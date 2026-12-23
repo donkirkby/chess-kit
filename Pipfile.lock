@@ -1107,12 +1107,12 @@
         },
         "svglib": {
             "hashes": [
-                "sha256:778a111c63100504c0b10381efdd999bf140cf96585c51714d407813ae1d54c5",
-                "sha256:d7c908f6c942ba0b60f494939a80a6f5db35d28f73dffcfbc4ecabc58a2c6394"
+                "sha256:5b8cb5ccde74b19eb5879dafe26e0046a71bef64571f4665618009fdf3757a29",
+                "sha256:94efdde21adf3dd6c6782f57261e8aa58eca0a411930c712a07f9982b9ca350b"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==2.5.0"
+            "version": "==2.6.0"
         },
         "svgwrite": {
             "hashes": [
